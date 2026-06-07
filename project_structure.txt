@@ -1,0 +1,5 @@
+sqa-assessment/
+├── backend/               # Node.js + Express
+├── frontend/              # React + TypeScript
+├── docker-compose.yml
+└── setup.sh               # One-click bash installer
